@@ -13,4 +13,10 @@ M (hold) to show the full map
 ENTER to chat, and send a mesage
 Esc to cancel chat
 
+## how it works
+- client sends each player an id to identify them
+- when the player connects they get a list of all tiles that are painted, and their locations
+- every player reports their osition to the client every 50 ms, which then broadcasts it back to all players
+- painting and chat actions are player triggered, get sent to the client, and then back to every player
+
 this game gan be hosted by connecting to it on https://render.com/
