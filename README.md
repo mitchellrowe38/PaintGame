@@ -20,3 +20,9 @@ Esc to cancel chat
 - painting and chat actions are player triggered, get sent to the client, and then back to every player
 
 this game gan be hosted by connecting to it on https://render.com/
+
+it was hosted publicly at https://paintgame.onrender.com/ but has been deactivated
+
+<img width="1504" height="857" alt="Screenshot 2026-12-31 at 5 56 05 PM" src="https://github.com/user-attachments/assets/b8ea7b78-4a63-4a5b-9939-e1b91d8e3b03" />
+<img width="1505" height="854" alt="Screenshot 2026-12-31 at 5 56 19 PM" src="https://github.com/user-attachments/assets/83279c71-2234-4724-b153-9b84df3208af" />
+
